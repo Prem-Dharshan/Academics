@@ -1,0 +1,35 @@
+
+;; Function main (main, funcdef_no=127, decl_uid=4290, cgraph_uid=128, symbol_order=127)
+
+
+Analyzing function body size: main/127
+
+IPA function summary for main/127
+  global time:     13.000000
+  self size:       5
+  global size:     5
+  min size:       0
+  self stack:      0
+  global stack:    0
+    size:1.000000, time:2.000000
+    size:2.000000, time:0.000000,  executed if:(not inlined)
+  calls:
+    __builtin_puts/128 function body not available
+      freq:1.00 loop depth: 0 size: 2 time: 11
+
+int main ()
+{
+  int D.4293;
+  int _3;
+
+  <bb 2> :
+  __builtin_puts (&"Hello, World!"[0]);
+  _3 = 0;
+
+  <bb 3> :
+<L0>:
+  return _3;
+
+}
+
+

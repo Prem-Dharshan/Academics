@@ -1,0 +1,17 @@
+
+;; Function main (main, funcdef_no=127, decl_uid=4290, cgraph_uid=128, symbol_order=127)
+
+int main ()
+{
+  int D.4293;
+
+  {
+    printf ("Hello, World!\n");
+    D.4293 = 0;
+    return D.4293;
+  }
+  D.4293 = 0;
+  return D.4293;
+}
+
+

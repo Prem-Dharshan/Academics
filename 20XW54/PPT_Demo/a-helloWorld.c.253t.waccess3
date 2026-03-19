@@ -1,0 +1,28 @@
+
+;; Function main (main, funcdef_no=127, decl_uid=4290, cgraph_uid=128, symbol_order=127)
+
+pointer_query counters:
+  index cache size:   0
+  index entries:      0
+  access cache size:  0
+  access entries:     0
+  hits:               0
+  misses:             0
+  failures:           0
+  max_depth:          0
+int main ()
+{
+  int D.4293;
+  int _3;
+
+  <bb 2> :
+  __builtin_puts (&"Hello, World!"[0]);
+  _3 = 0;
+
+  <bb 3> :
+<L0>:
+  return _3;
+
+}
+
+

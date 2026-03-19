@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Process Scheduling Simulator</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="text/javascript" src="https://www.gstatic.com/charts/script.js"></script>
+</head>
+<!-- BODY -->
+<body>
+    
+    <!-- HEADER -->
+    <div class="container">
+        <div style="text-align: center; margin-bottom: 20px;">
+            <a href="about.html" style="text-decoration: none;">
+                <button style="padding: 8px 16px; background-color: purple; color: #fff; border: none; border-radius: 5px; cursor: pointer;">
+                    About
+                </button>
+            </a>
+            <!-- scheduler -->
+    <div class="container">
+        <h1>Process Scheduling Simulator</h1>
+        <div class="input-section">
+            <label for="process-count">Number of Processes:</label>
+            <input type="number" id="process-count" class="input-field">
+            <button class="btn" onclick="addProcessFields()">Add Processes</button>
+        </div>
+        <br>
+        <div id="process-fields"></div>
+        <br>
+        <div class="algorithm-select">
+            <label for="algorithm">Select Algorithm:</label>
+
+            <select id="algorithm" class="input-field" onchange="toggleTQ()">
+                <option value="fcfs">First Come First Serve (FCFS)</option>
+                <option value="sjf">Shortest Job First (SJF)</option>
+                <option value="rr">Round Robin (RR)</option>
+                <option value="srtf">Shortest Remaining Time First (SRTF)</option>
+                <option value="priority">Priority Scheduling</option>           
+            </select>
+
+            <label for="time-quantum">Time Quantum (for RR):</label>
+            <input type="number" id="time-quantum" class="input-field" disabled>
+
+            <label for="context">Context Switch:</label>
+            <input type="number" id="context" class="input-field" enabled>
+
+        </div>
+<!-- RUN ALGOOOSS -->
+        <button class="btn" onclick="runAlgorithm()">Run Algorithm</button>
+        <div id="result" class="result"></div>
+        <br>
+<!-- GANTT CHART -->
+        <div class="show-gantt">
+            <label for="show-gantt-checkbox">Show Gantt Chart:</label>
+            <input type="checkbox" id="show-gantt-checkbox" onchange="toggleGantt()">
+        </div>
+        <div id="gantt-chart" class="gantt-chart"></div>
+        
+    </div>
+
+
+    <script src="script.js"></script>
+  
+    <!-- </script> -->
+</body>
+</html>

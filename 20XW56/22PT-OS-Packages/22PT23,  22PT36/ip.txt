@@ -1,0 +1,102 @@
+1.0.0.0 1.0.0.255       13335   Cloudflare, Inc.
+1.0.4.0 1.0.7.255       38803   Wirefreebroadband Pty Ltd
+1.0.16.0        1.0.16.255      2519    ARTERIA Networks Corporation
+1.0.32.0        1.0.32.255      141748  QUANTUM DATA COMMUNICATIONS, INC.
+1.0.64.0        1.0.127.255     18144   Energia Communications,Inc.
+1.0.128.0       1.0.255.255     23969   TOT Public Company Limited
+1.1.1.0 1.1.1.255       13335   Cloudflare, Inc.
+1.1.8.0 1.1.8.255       138421  China Unicom
+1.1.64.0        1.1.126.255     2519    ARTERIA Networks Corporation
+1.1.128.0       1.1.255.255     23969   TOT Public Company Limited
+1.2.4.0 1.2.4.255       24151   China Internet Network Infomation Center
+1.2.128.0       1.2.165.255     23969   TOT Public Company Limited
+1.2.166.0       1.2.166.255     9737    TOT Public Company Limited
+1.2.167.0       1.2.255.255     23969   TOT Public Company Limited
+1.4.128.0       1.4.255.255     23969   TOT Public Company Limited
+1.5.0.0 1.5.255.255     4725    SoftBank Corp.
+1.6.0.0 1.6.218.255     9583    Sify Limited
+1.6.219.0       1.6.219.255     137130  Punjab National Bank
+1.6.220.0       1.6.225.255     9583    Sify Limited
+1.6.226.0       1.6.227.255     132215  Power Grid Corporation of India Limited
+1.6.228.0       1.6.228.255     9583    Sify Limited
+1.6.229.0       1.6.230.255     4755    Tata Communications Limited
+1.6.231.0       1.7.0.255       9583    Sify Limited
+1.7.8.0 1.7.15.255      9583    Sify Limited
+1.7.128.0       1.7.141.255     9583    Sify Limited
+1.7.142.0       1.7.142.255     132215  Power Grid Corporation of India Limited
+1.7.143.0       1.7.150.255     9583    Sify Limited
+1.7.151.0       1.7.151.255     132215  Power Grid Corporation of India Limited
+1.7.152.0       1.7.160.255     9583    Sify Limited
+1.7.161.0       1.7.162.255     132215  Power Grid Corporation of India Limited
+1.7.163.0       1.7.177.255     9583    Sify Limited
+1.7.178.0       1.7.178.255     137130  Punjab National Bank
+1.7.179.0       1.7.190.255     9583    Sify Limited
+1.7.191.0       1.7.191.255     137130  Punjab National Bank
+1.7.192.0       1.7.199.255     9583    Sify Limited
+1.7.200.0       1.7.202.255     132215  Power Grid Corporation of India Limited
+1.7.203.0       1.7.203.255     4755    Tata Communications Limited
+1.7.204.0       1.7.204.255     9583    Sify Limited
+1.7.205.0       1.7.205.255     140202  Fullerton India Credit Co. Ltd.
+1.7.206.0       1.7.224.255     9583    Sify Limited
+1.7.225.0       1.7.225.255     396421  PALO ALTO NETWORKS
+1.7.226.0       1.7.228.255     9583    Sify Limited
+1.7.229.0       1.7.229.255     4755    Tata Communications Limited
+1.7.230.0       1.7.245.255     9583    Sify Limited
+1.7.246.0       1.7.246.255     141809  Sify Technologies Limited
+1.7.247.0       1.7.247.255     141810  Sify Technologies Limited
+1.8.0.0 1.8.255.255     38345   Internet Domain Name System Beijing Engineering Resrarch Center Ltd.
+1.9.0.0 1.9.255.255     4788    Tmnet, Telekom Malaysia Bhd.
+1.10.10.0       1.10.10.255     148000  National Knowledge Network
+1.10.128.0      1.10.255.255    23969   TOT Public Company Limited
+1.11.0.0        1.11.7.255      18313   LG HelloVision Corp.
+1.11.8.0        1.11.19.255     18318   LG HelloVision Corp.
+1.11.24.0       1.11.31.255     18313   LG HelloVision Corp.
+1.11.40.0       1.11.47.255     18313   LG HelloVision Corp.
+1.11.56.0       1.11.63.255     18313   LG HelloVision Corp.
+1.11.64.0       1.11.91.255     38091   LG HelloVision Corp.
+1.11.92.0       1.11.94.255     45996   DAOU TECHNOLOGY
+1.11.95.0       1.11.95.255     38091   LG HelloVision Corp.
+1.11.96.0       1.11.127.255    38669   LG HelloVision Corp.
+1.11.128.0      1.11.255.255    17839   LG HelloVision Corp.
+1.12.0.0        1.12.33.255     45090   Shenzhen Tencent Computer Systems Company Limited
+1.12.34.0       1.12.35.255     132203  Shenzhen Tencent Computer Systems Company Limited
+1.12.36.0       1.15.255.255    45090   Shenzhen Tencent Computer Systems Company Limited
+1.16.0.0        1.16.63.255     45996   DAOU TECHNOLOGY
+1.18.116.0      1.18.116.255    131098  Korea Internet Security Agency
+1.18.118.0      1.18.118.255    131099  Korea Internet Security Agency
+1.18.119.0      1.18.119.255    131100  Korea Internet Security Agency
+1.18.121.0      1.18.121.255    131884  Korea Internet Security Agency
+1.18.122.0      1.18.123.255    23599   Korea Internet Security Agency
+1.18.125.0      1.18.126.255    23599   Korea Internet Security Agency
+1.18.127.0      1.18.130.255    23596   Korea Internet Security Agency
+1.18.132.0      1.18.135.255    23600   Korea Internet Security Agency
+1.20.0.0        1.20.116.255    23969   TOT Public Company Limited
+1.20.117.0      1.20.117.255    56120   TOT Mobile Co LTD
+1.20.118.0      1.20.118.255    23969   TOT Public Company Limited
+1.20.119.0      1.20.123.255    56120   TOT Mobile Co LTD
+1.20.124.0      1.20.124.255    23969   TOT Public Company Limited
+1.20.125.0      1.20.127.255    56120   TOT Mobile Co LTD
+1.20.128.0      1.20.255.255    23969   TOT Public Company Limited
+1.21.0.0        1.21.95.255     2519    ARTERIA Networks Corporation
+1.21.96.0       1.21.111.255    59125   FAMILY NET JAPAN INCORPORATED
+1.21.112.0      1.21.127.255    2519    ARTERIA Networks Corporation
+1.21.128.0      1.21.143.255    59125   FAMILY NET JAPAN INCORPORATED
+1.21.144.0      1.21.255.255    2519    ARTERIA Networks Corporation
+1.22.0.0        1.23.86.255     45528   Tikona Infinet Ltd.
+1.23.88.0       1.23.88.255     45528   Tikona Infinet Ltd.
+1.23.90.0       1.23.91.255     45528   Tikona Infinet Ltd.
+1.23.93.0       1.23.94.255     45528   Tikona Infinet Ltd.
+1.23.96.0       1.23.112.255    45528   Tikona Infinet Ltd.
+1.23.114.0      1.23.119.255    45528   Tikona Infinet Ltd.
+1.23.121.0      1.23.255.255    45528   Tikona Infinet Ltd.
+1.24.0.0        1.24.31.255     4837    CHINA UNICOM China169 Backbone
+1.24.32.0       1.24.39.255     139007  UNICOM InnerMongolia province network
+1.24.40.0       1.24.79.255     4837    CHINA UNICOM China169 Backbone
+1.24.80.0       1.24.94.255     139007  UNICOM InnerMongolia province network
+1.24.95.0       1.24.191.255    4837    CHINA UNICOM China169 Backbone
+1.24.192.0      1.24.199.255    139007  UNICOM InnerMongolia province network
+1.24.200.0      1.24.215.255    4837    CHINA UNICOM China169 Backbone
+1.24.216.0      1.24.219.255    139007  UNICOM InnerMongolia province network
+1.24.220.0      1.24.235.255    4837    CHINA UNICOM China169 Backbone
+1.24.236.0      1.24.239.255    139007  UNICOM InnerMongolia province network
+
