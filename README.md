@@ -16,4 +16,5 @@ Coursework from the M.Sc. Software Systems programme (2020 regulations), by Prem
 - **Licence:** [GPL-3.0-only](LICENSE). Copyright © 2026 Prem Dharshan D. “Prem Dharshan D™”, “DPD™” and “EWhizard™” are unregistered trademarks of Prem Dharshan D.
 - **Independent work:** not affiliated with, endorsed by, or contributed to by PSG College of Technology or its faculty.
 - **Index:** [all courses and repositories](https://github.com/Prem-Dharshan/academics-index) · full details in [`NOTICE.md`](NOTICE.md)
+- **Third-party code:** `20XW56/redis/` is James Smith's code from *Build Your Own Redis with C/C++*, credited in [`CREDITS.md`](20XW56/redis/CREDITS.md) and not covered by my licence.
 <!-- academic-info:end -->

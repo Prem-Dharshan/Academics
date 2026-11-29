@@ -22,6 +22,10 @@ This repository is an independent personal work. PSG College of Technology and i
 
 Third-party libraries, datasets, images, fonts and problem statements that may appear here remain under their own licences and owners, and are not covered by this repository's licence.
 
+## Third-party code in this repository
+
+- `20XW56/redis/`: code from *Build Your Own Redis with C/C++* by James Smith ([build-your-own.org](https://build-your-own.org/redis/)). It is his work, not mine, and is not covered by this repository's licence. See [`20XW56/redis/CREDITS.md`](20XW56/redis/CREDITS.md).
+
 ## Academic integrity
 
 Using this code in your own coursework submissions without attribution may break your institution's academic integrity rules. The licence's attribution requirements do not override those rules.
